@@ -2,7 +2,7 @@
     "name" : "genkgo/push",
     "description": "Send push messages to Android and Apple using one interface.",
     "require" : {
-        "php": "~8.3.0 || ~8.4.0",
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
         "ext-json" : "*",
         "ext-openssl" : "*",
         "apple/apn-push": "^v3.1.7",
